@@ -136,7 +136,7 @@ def ambil_semua_data(on_batch=None):
     "length": "10",
     "search[value]": "",
     "search[regex]": "false",
-    "_token": "9jISnA58LYJqTfYEh8AbxoQDPkQd7aqRm8jTepy2",
+    "_token": YOUR_TOKEN,
     "kategori": "",
     "kbli": "",
     "provinsi": "108",
